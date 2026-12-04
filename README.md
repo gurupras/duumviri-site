@@ -10,13 +10,7 @@ Built with VitePress. Never add screenshots or clips of the game: they show Caes
 
 ## Publishing
 
-Push to `main`, then on the web server run `~/workspace/duumviri/site/deploy/update.sh`. It pulls
-and builds the site into `.vitepress/dist`, which nginx serves.
+Push to `main`. GitHub Actions builds the site and publishes it to GitHub Pages.
 
-## First set-up of the web server
-
-1. A DNS record for `duumviri.gurupras.me` pointing at the server.
-2. `git clone https://github.com/gurupras/duumviri-site ~/workspace/duumviri/site`, then
-   `deploy/update.sh` in it.
-3. As root: link `deploy/duumviri.gurupras.me.conf` into `/etc/nginx/sites-enabled/`, then
-   `nginx -t && systemctl reload nginx`.
+The custom domain is set in the repository's Pages settings, with a DNS `CNAME` record for
+`duumviri.gurupras.me` pointing at `gurupras.github.io`.
