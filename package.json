@@ -1,0 +1,15 @@
+{
+  "name": "duumviri-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The website of Duumviri, two-player co-op for Caesar III",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3"
+  }
+}

@@ -1,0 +1,29 @@
+name: Build the site
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: tar -czf site.tar.gz -C .vitepress/dist .
+      - name: Publish for the web server to fetch
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view site >/dev/null 2>&1 ||
+            gh release create site --title "Latest site build" --notes "Fetched by deploy/update.sh."
+          gh release upload site site.tar.gz --clobber
