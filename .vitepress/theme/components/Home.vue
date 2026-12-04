@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { withBase } from 'vitepress'
+import { releaseBase, useDownloads } from '../downloads'
+import Downloads from './Downloads.vue'
 import Footage from './Footage.vue'
 import Frieze from './Frieze.vue'
 import GameIcon from './GameIcon.vue'
@@ -13,12 +15,7 @@ const shared = [
   { icon: 'open-gate', title: 'Join at any time', text: 'The host can start alone and let the other player in later. A player who leaves can come back.' }
 ] as const
 
-const release = 'https://github.com/gurupras/duumviri/releases/latest/download/'
-const downloads = [
-  { system: 'Windows', detail: '64-bit', file: 'duumviri-windows-x64.zip' },
-  { system: 'Linux', detail: 'x86-64', file: 'duumviri-linux-x86_64.zip' },
-  { system: 'macOS', detail: 'Intel and Apple silicon', file: 'duumviri-macos-universal.zip' }
-]
+const { suggested } = useDownloads()
 </script>
 
 <template>
@@ -33,7 +30,9 @@ const downloads = [
           <div class="pitch">
             <p>Duumviri adds co-op to Caesar III. You and a friend run the same city at the same time, each on your own computer.</p>
             <div class="actions">
-              <a class="button primary" href="#download"><GameIcon name="cloud-download" />Download</a>
+              <a class="button primary" :href="suggested ? releaseBase + suggested.file : '#download'">
+                <GameIcon name="cloud-download" />{{ suggested ? `Download for ${suggested.system}` : 'Download' }}
+              </a>
               <a class="button" :href="withBase('/play')">How to play together</a>
             </div>
           </div>
@@ -113,16 +112,7 @@ const downloads = [
       <div class="wrap narrow">
         <h2>Download</h2>
         <p class="lead">You both need the same release and your own copy of Caesar III. The download has none of the game’s files.</p>
-        <ul class="downloads">
-          <li v-for="d in downloads" :key="d.file">
-            <a :href="release + d.file">
-              <GameIcon name="cloud-download" />
-              <span class="system">{{ d.system }}</span>
-              <span class="detail">{{ d.detail }}</span>
-              <span class="file">{{ d.file }}</span>
-            </a>
-          </li>
-        </ul>
+        <Downloads />
         <p>Then <a :href="withBase('/install/')">install it</a>. There are also <a href="https://github.com/gurupras/duumviri/releases">all releases and checksums</a>, and the <a href="https://github.com/gurupras/duumviri">source code</a>.</p>
         <aside class="early">
           <h3>Early version</h3>
@@ -343,42 +333,6 @@ figure {
   margin: 0 auto;
 }
 
-.downloads {
-  margin: 0 0 24px;
-  padding: 0;
-  list-style: none;
-}
-.downloads a {
-  display: grid;
-  grid-template-columns: auto auto 1fr;
-  align-items: center;
-  gap: 0 16px;
-  margin-bottom: 10px;
-  padding: 16px 20px;
-  background: var(--vp-c-bg-elv);
-  border-left: 6px solid var(--cinnabar);
-}
-.downloads a:hover {
-  background: var(--vp-c-bg-soft);
-}
-.downloads .game-icon {
-  grid-row: span 2;
-  font-size: 34px;
-  color: var(--vp-c-brand-1);
-}
-.downloads .system {
-  font-family: var(--font-display);
-  font-size: 23px;
-}
-.downloads .detail {
-  color: var(--vp-c-text-2);
-}
-.downloads .file {
-  grid-column: 2 / -1;
-  font-size: 15px;
-  color: var(--vp-c-text-3);
-  overflow-wrap: anywhere;
-}
 .early {
   margin: 28px 0;
   padding: 18px 22px;
