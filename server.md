@@ -8,9 +8,9 @@ icon: server-rack
 The released game does not use the play server yet. Today players [connect by address](/play).
 :::
 
-When it is finished, the host will give the other player a short code to type, and the two games
-will connect over the internet. They will connect directly if their networks allow it, and through
-the server otherwise. Anyone will be able to run a server and point the game at it.
+Once the game supports it, the host will give the other player a short code to type, and the two
+games will connect over the internet, directly if their networks allow it and through the server
+if not. Anyone will be able to run a server and point the game at it.
 
 The server is one program with no database and no accounts.
 
@@ -23,4 +23,5 @@ The server is one program with no database and no accounts.
 | Windows, x86-64 | [duumviri-server-windows-amd64.exe](https://github.com/gurupras/duumviri-server/releases/latest/download/duumviri-server-windows-amd64.exe) |
 | Windows, arm64 | [duumviri-server-windows-arm64.exe](https://github.com/gurupras/duumviri-server/releases/latest/download/duumviri-server-windows-arm64.exe) |
 
-How to run it, and its limits: [duumviri-server on GitHub](https://github.com/gurupras/duumviri-server).
+[duumviri-server on GitHub](https://github.com/gurupras/duumviri-server) explains how to run it and
+lists its limits.

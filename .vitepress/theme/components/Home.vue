@@ -91,9 +91,9 @@ const { suggested } = useDownloads()
           <span class="stone"><GameIcon name="shaking-hands" /></span>
           <h2>How to join a game</h2>
           <ol class="steps">
-            <li><strong>One of you hosts.</strong> In the main menu, choose Play together, then Host a game.</li>
-            <li><strong>Pass on the address.</strong> Tell your friend one of the addresses shown.</li>
-            <li><strong>The other joins.</strong> They type it under Play together and choose Join.</li>
+            <li>One of you chooses Play together in the main menu, then Host a game.</li>
+            <li>The host passes on one of the addresses shown.</li>
+            <li>The other types it under Play together and chooses Join.</li>
           </ol>
           <p>This works on a home network, or between two homes over a VPN such as Tailscale. There is no password or encryption yet, so <a :href="withBase('/play')">read this before you host</a>.</p>
         </div>
@@ -113,7 +113,7 @@ const { suggested } = useDownloads()
         <h2>Download</h2>
         <p class="lead">You both need the same release and your own copy of Caesar III. The download has none of the game’s files.</p>
         <Downloads />
-        <p>Then <a :href="withBase('/install/')">install it</a>. There are also <a href="https://github.com/gurupras/duumviri/releases">all releases and checksums</a>, and the <a href="https://github.com/gurupras/duumviri">source code</a>.</p>
+        <p>Then <a :href="withBase('/install/')">install it</a>. GitHub has <a href="https://github.com/gurupras/duumviri/releases">all releases and checksums</a> and the <a href="https://github.com/gurupras/duumviri">source code</a>.</p>
         <aside class="early">
           <h3>Early version</h3>
           <p>Players connect by address, over a home network or a VPN. Play over the internet without a VPN is still being built. macOS builds are made automatically and have not been played on a Mac yet.</p>

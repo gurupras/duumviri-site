@@ -12,7 +12,7 @@ Both players need the same release of Duumviri.
 2. Tell the other player one of the addresses shown.
 3. **Choose a city**: start a mission or load a saved game. You can play while you wait.
 
-In the city, **File**, **Play together** shows this screen again.
+While in a city, choose **File**, then **Play together**, to see this screen again.
 
 ## Join
 

@@ -33,7 +33,7 @@ AppImages need FUSE 2 (the `libfuse2` or `libfuse2t64` package on Debian and Ubu
 
 ## macOS
 
-1. Unzip the download, open `Duumviri.dmg` and copy the app (`augustus`) to Applications.
+1. Unzip the download, open `Duumviri.dmg` and copy the app, named `augustus`, to Applications.
 2. The app is not notarized, so macOS blocks the first start. Open **System Settings**,
    **Privacy & Security**, and choose **Open Anyway**.
 3. Point it to your Caesar III folder.
