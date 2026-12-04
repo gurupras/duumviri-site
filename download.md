@@ -1,3 +1,7 @@
+---
+icon: cloud-download
+---
+
 # Download
 
 Both players need the **same release**, and each needs their own copy of Caesar III.

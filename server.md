@@ -1,3 +1,7 @@
+---
+icon: server-rack
+---
+
 # Play server
 
 ::: warning In development

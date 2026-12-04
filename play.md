@@ -1,3 +1,7 @@
+---
+icon: shaking-hands
+---
+
 # Play together
 
 Both players need the same release of Duumviri.

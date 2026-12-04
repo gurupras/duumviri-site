@@ -1,3 +1,7 @@
+---
+icon: trowel
+---
+
 # Install
 
 ## First: Caesar III
