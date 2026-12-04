@@ -82,3 +82,16 @@ body {
 .VPHome {
   margin-bottom: 0 !important;
 }
+
+/* the theme's 14px is too small for the top bar in this typeface */
+.VPNavBar .VPNavBarMenu .VPNavBarMenuLink {
+  font-size: 17px;
+}
+
+.VPNavBar .DocSearch-Button .DocSearch-Button-Placeholder {
+  font-size: 16px;
+}
+
+.VPNavScreen .VPNavScreenMenu .VPNavScreenMenuLink {
+  font-size: 18px;
+}
