@@ -8,9 +8,9 @@ icon: server-rack
 The released game does not use the play server yet. Today players [connect by address](/play).
 :::
 
-The aim: the host shares a short code, the other player types it, and the two games connect over
-the internet, directly where their networks allow it and through the server where they do not.
-Anyone will be able to run a server and point the game at it.
+When it is finished, the host will give the other player a short code to type, and the two games
+will connect over the internet. They will connect directly if their networks allow it, and through
+the server otherwise. Anyone will be able to run a server and point the game at it.
 
 The server is one program with no database and no accounts.
 

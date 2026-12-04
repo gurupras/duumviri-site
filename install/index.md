@@ -4,7 +4,7 @@ icon: trowel
 
 # Install
 
-## First: Caesar III
+## You need Caesar III
 
 Duumviri uses the graphics, sounds and maps of your own copy of Caesar III, patched to version
 1.0.1.0. If the game says the patch is missing, see

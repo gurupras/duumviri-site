@@ -6,11 +6,11 @@ import GameIcon from './GameIcon.vue'
 
 const shared = [
   { icon: 'ancient-columns', title: 'One city', text: 'Both of you build, manage labour and trade, and answer imperial requests.' },
-  { icon: 'two-coins', title: 'One treasury', text: 'Every denarius either of you spends comes out of the same purse.' },
-  { icon: 'roman-shield', title: 'One army', text: 'Both of you can command the legions when the city is attacked.' },
+  { icon: 'two-coins', title: 'One treasury', text: 'You both spend from the same funds.' },
+  { icon: 'roman-shield', title: 'One army', text: 'When the city is attacked, either of you can command the legions.' },
   { icon: 'sundial', title: 'One clock', text: 'Pause, game speed and map rotation apply to both screens.' },
   { icon: 'backward-time', title: 'Your own undo', text: 'Each of you can undo your own last build, not your partner’s.' },
-  { icon: 'open-gate', title: 'Join at any time', text: 'The host can start alone. The other joins now or later, and can come back after leaving.' }
+  { icon: 'open-gate', title: 'Join at any time', text: 'The host can start alone and let the other player in later. A player who leaves can come back.' }
 ] as const
 
 const release = 'https://github.com/gurupras/duumviri/releases/latest/download/'
@@ -31,7 +31,7 @@ const downloads = [
             <p class="motto">Two players, one city</p>
           </div>
           <div class="pitch">
-            <p>Co-op for Caesar III. Build, trade and defend the same city at the same time, each on your own computer.</p>
+            <p>Duumviri adds co-op to Caesar III. You and a friend run the same city at the same time, each on your own computer.</p>
             <div class="actions">
               <a class="button primary" href="#download"><GameIcon name="cloud-download" />Download</a>
               <a class="button" :href="withBase('/play')">How to play together</a>
@@ -39,7 +39,7 @@ const downloads = [
           </div>
         </header>
         <Footage name="town" eager label="Two players’ screens side by side as a new town is laid out">
-          Two screens, one town. This footage replays a recorded game with its building split between two connected copies of Duumviri.
+          Both players’ screens as a town is laid out. This is a recorded game, replayed on two connected copies of Duumviri with the building split between them.
         </Footage>
       </div>
     </section>
@@ -49,7 +49,7 @@ const downloads = [
     <section class="band">
       <div class="wrap">
         <h2>What the two of you share</h2>
-        <p class="lead">Duumviri were pairs of magistrates who governed a Roman town together. Here the pair is you and a friend.</p>
+        <p class="lead">The name comes from the duumviri, magistrates who governed Roman towns in pairs.</p>
         <ul class="shared">
           <li v-for="item in shared" :key="item.title">
             <span class="stone"><GameIcon :name="item.icon" /></span>
@@ -78,8 +78,8 @@ const downloads = [
     <section class="band sea">
       <div class="wrap">
         <span class="stone"><GameIcon name="brick-wall" /></span>
-        <h2>Raise the same wall</h2>
-        <p class="lead">Work side by side on one defence, or look after opposite ends of the province. What either of you builds appears for both.</p>
+        <h2>Build the same wall</h2>
+        <p class="lead">You can work next to each other on one stretch of wall or at opposite ends of the map. Whatever one of you builds shows up for the other.</p>
         <Footage name="wall" label="Both players adding towers and roads along one long city wall">
           Player 1 and Player 2 adding towers to one wall.
         </Footage>
@@ -90,13 +90,13 @@ const downloads = [
       <div class="wrap split reverse">
         <div>
           <span class="stone"><GameIcon name="shaking-hands" /></span>
-          <h2>Into one city in three steps</h2>
+          <h2>How to join a game</h2>
           <ol class="steps">
             <li><strong>One of you hosts.</strong> In the main menu, choose Play together, then Host a game.</li>
             <li><strong>Pass on the address.</strong> Tell your friend one of the addresses shown.</li>
             <li><strong>The other joins.</strong> They type it under Play together and choose Join.</li>
           </ol>
-          <p>It works on one home network, or between homes over a VPN such as Tailscale. <a :href="withBase('/play')">Read this before you host</a>: there is no password or encryption yet.</p>
+          <p>This works on a home network, or between two homes over a VPN such as Tailscale. There is no password or encryption yet, so <a :href="withBase('/play')">read this before you host</a>.</p>
         </div>
         <figure>
           <img :src="withBase('/media/join.webp')" width="480" height="440" loading="lazy" alt="The Play together screen, with buttons to host a game or join one" />
@@ -112,7 +112,7 @@ const downloads = [
     <section id="download" class="band">
       <div class="wrap narrow">
         <h2>Download</h2>
-        <p class="lead">Both players need the same release, and each needs their own copy of Caesar III. No game files are included.</p>
+        <p class="lead">You both need the same release and your own copy of Caesar III. The download has none of the game’s files.</p>
         <ul class="downloads">
           <li v-for="d in downloads" :key="d.file">
             <a :href="release + d.file">
@@ -128,7 +128,7 @@ const downloads = [
           <h3>Early version</h3>
           <p>Players connect by address, over a home network or a VPN. Play over the internet without a VPN is still being built. macOS builds are made automatically and have not been played on a Mac yet.</p>
         </aside>
-        <p class="origin">Duumviri is a fork of <a href="https://github.com/Keriew/augustus">Augustus</a>, an enhanced open-source engine for Caesar III, with two-player co-op added. <a :href="withBase('/about')">About and credits</a>.</p>
+        <p class="origin">Duumviri is a fork of <a href="https://github.com/Keriew/augustus">Augustus</a>, an enhanced open-source engine for Caesar III. This fork adds two-player co-op. <a :href="withBase('/about')">About and credits</a>.</p>
       </div>
     </section>
   </div>

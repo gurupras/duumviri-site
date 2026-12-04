@@ -4,9 +4,8 @@ icon: scroll-unfurled
 
 # About and credits
 
-Duumviri stands on [Augustus](https://github.com/Keriew/augustus) and
-[Julius](https://github.com/bvschaik/julius), the work of their many authors. The design of co-op
-drew on [haris44/julius-multiplayer](https://github.com/haris44/julius-multiplayer). Duumviri is a
+Duumviri is built on [Augustus](https://github.com/Keriew/augustus) and
+[Julius](https://github.com/bvschaik/julius), which many people wrote. The co-op design borrows from [haris44/julius-multiplayer](https://github.com/haris44/julius-multiplayer). Duumviri is a
 separate project: please report its problems [here](https://github.com/gurupras/duumviri/issues),
 not to Augustus.
 
