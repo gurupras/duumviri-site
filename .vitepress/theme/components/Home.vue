@@ -49,7 +49,7 @@ const downloads = [
     <section class="band">
       <div class="wrap">
         <h2>What the two of you share</h2>
-        <p class="lead">The name comes from the duumviri, magistrates who governed Roman towns in pairs.</p>
+        <p class="lead">The name comes from the <a href="https://en.wikipedia.org/wiki/Duumviri">duumviri</a>, magistrates who governed Roman towns in pairs.</p>
         <ul class="shared">
           <li v-for="item in shared" :key="item.title">
             <span class="stone"><GameIcon :name="item.icon" /></span>
