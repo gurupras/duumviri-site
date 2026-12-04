@@ -2,11 +2,12 @@ import { defineConfig } from 'vitepress'
 
 export default defineConfig({
   lang: 'en-US',
+  base: '/duumviri-site/',
   title: 'Duumviri',
   description: 'Two-player co-op for Caesar III: govern one city together.',
   cleanUrls: true,
   srcExclude: ['README.md'],
-  head: [['link', { rel: 'icon', href: '/icon.svg', type: 'image/svg+xml' }]],
+  head: [['link', { rel: 'icon', href: '/duumviri-site/icon.svg', type: 'image/svg+xml' }]],
 
   themeConfig: {
     nav: [
