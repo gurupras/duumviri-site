@@ -4,15 +4,12 @@ icon: server-rack
 
 # Play server
 
-::: warning In development
-The released game does not use the play server yet. Today players [connect by address](/play).
-:::
+The play server lets two players meet over the internet with a short code. The host's game shows the
+code, the other player types it, and the two games connect directly where their networks allow it
+and through the server where they do not. Anyone can run a server. It is one program with no
+database and no accounts, and it cannot read what the two games send each other.
 
-Once the game supports it, the host will give the other player a short code to type, and the two
-games will connect over the internet, directly if their networks allow it and through the server
-if not. Anyone will be able to run a server and point the game at it.
-
-The server is one program with no database and no accounts.
+It is needed by Duumviri 0.3.0 and later. Use server version 0.1.1 or later.
 
 | System | Download |
 | --- | --- |
@@ -23,5 +20,18 @@ The server is one program with no database and no accounts.
 | Windows, x86-64 | [duumviri-server-windows-amd64.exe](https://github.com/gurupras/duumviri-server/releases/latest/download/duumviri-server-windows-amd64.exe) |
 | Windows, arm64 | [duumviri-server-windows-arm64.exe](https://github.com/gurupras/duumviri-server/releases/latest/download/duumviri-server-windows-arm64.exe) |
 
-[duumviri-server on GitHub](https://github.com/gurupras/duumviri-server) explains how to run it and
-lists its limits.
+## Running one
+
+Open UDP port 7734, in your provider's firewall too. Then run, for example:
+
+```sh
+chmod +x duumviri-server-linux-amd64
+./duumviri-server-linux-amd64 --total-rate 4194304
+```
+
+`--total-rate` caps what the server relays for all games together, here 4 MiB/s in each direction.
+On first start the server writes a password to `duumviri-server.password`. Give hosts the server's
+address and the password. Guests need only the address and the game's code.
+
+Its limits and a systemd unit are described at
+[duumviri-server on GitHub](https://github.com/gurupras/duumviri-server).

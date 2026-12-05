@@ -92,10 +92,10 @@ const { suggested } = useDownloads()
           <h2>How to join a game</h2>
           <ol class="steps">
             <li>One of you chooses Play together in the main menu, then Host a game.</li>
-            <li>The host passes on one of the addresses shown.</li>
-            <li>The other types it under Play together and chooses Join.</li>
+            <li>The host passes on the code shown, such as K7Q-94MX.</li>
+            <li>The other chooses Play together, then Join with a code, and types it.</li>
           </ol>
-          <p>This works on a home network, or between two homes over a VPN such as Tailscale. There is no password or encryption yet, so <a :href="withBase('/play')">read this before you host</a>.</p>
+          <p>Codes work over the internet through a <a :href="withBase('/server')">play server</a> that you or someone you trust runs. You can also join by address, on a home network or over a VPN. That way has no password or encryption, so <a :href="withBase('/play')">read this before you host</a>.</p>
         </div>
         <figure>
           <img :src="withBase('/media/join.webp')" width="480" height="440" loading="lazy" alt="The Play together screen, with buttons to host a game or join one" />
@@ -116,7 +116,7 @@ const { suggested } = useDownloads()
         <p>Then <a :href="withBase('/install/')">install it</a>. GitHub has <a href="https://github.com/gurupras/duumviri/releases">all releases and checksums</a> and the <a href="https://github.com/gurupras/duumviri">source code</a>.</p>
         <aside class="early">
           <h3>Early version</h3>
-          <p>Players connect by address, over a home network or a VPN. Play over the internet without a VPN is still being built. macOS builds are made automatically and have not been played on a Mac yet.</p>
+          <p>To play over the internet with a code, someone has to run a <a :href="withBase('/server')">play server</a>. macOS builds are made automatically and have not been played on a Mac yet.</p>
         </aside>
         <p class="origin">Duumviri is a fork of <a href="https://github.com/Keriew/augustus">Augustus</a>, an enhanced open-source engine for Caesar III. This fork adds two-player co-op. <a :href="withBase('/about')">About and credits</a>.</p>
       </div>

@@ -3,9 +3,9 @@ import { computed, onMounted, ref } from 'vue'
 export const releaseBase = 'https://github.com/gurupras/duumviri/releases/latest/download/'
 
 export const downloads = [
-  { id: 'windows', system: 'Windows', detail: '64-bit', file: 'duumviri-windows-x64.zip' },
-  { id: 'linux', system: 'Linux', detail: 'x86-64', file: 'duumviri-linux-x86_64.zip' },
-  { id: 'macos', system: 'macOS', detail: 'Intel and Apple silicon', file: 'duumviri-macos-universal.zip' }
+  { id: 'windows', system: 'Windows', detail: '64-bit', file: 'duumviri.exe' },
+  { id: 'linux', system: 'Linux', detail: 'x86-64', file: 'Duumviri.AppImage' },
+  { id: 'macos', system: 'macOS', detail: 'Intel and Apple silicon', file: 'Duumviri.dmg' }
 ] as const
 
 export type SystemId = (typeof downloads)[number]['id']

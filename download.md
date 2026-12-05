@@ -13,4 +13,4 @@ Both players need the same release, and each needs their own copy of Caesar III.
 
 Then [install it](/install/).
 
-The play server has [its own downloads](/server). The released game does not use it yet.
+To play over the internet with a code, you also need a [play server](/server).
