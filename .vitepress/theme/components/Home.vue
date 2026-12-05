@@ -10,7 +10,7 @@ const shared = [
   { icon: 'ancient-columns', title: 'One city', text: 'Both of you build, manage labour and trade, and answer imperial requests.' },
   { icon: 'two-coins', title: 'One treasury', text: 'You both spend from the same funds.' },
   { icon: 'roman-shield', title: 'One army', text: 'When the city is attacked, either of you can command the legions.' },
-  { icon: 'sundial', title: 'One clock', text: 'Pause, game speed and map rotation apply to both screens.' },
+  { icon: 'sundial', title: 'One clock', text: 'Pause and game speed apply to both screens.' },
   { icon: 'backward-time', title: 'Your own undo', text: 'Each of you can undo your own last build, not your partner’s.' },
   { icon: 'open-gate', title: 'Join at any time', text: 'The host can start alone and let the other player in later. A player who leaves can come back.' }
 ] as const

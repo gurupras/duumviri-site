@@ -55,6 +55,6 @@ While in a city, choose **File**, then **Play together**, to see the host's scre
 
 - Both players build, and each can undo their own last build.
 - Pause and game speed are shared. Opening a window does not stop time for the other player.
-- Rotating the map turns both views.
+- Each of you rotates your own view of the map. Your partner’s view stays as it is.
 - Saved games are kept by the host, and only the host can load a game or restart a mission.
 - If the two cities ever differ, both are replaced with the host's.
